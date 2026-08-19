@@ -1,0 +1,12 @@
+{% block title %}
+    Round {{ round_number }} of {{ C.NUM_ROUNDS }}
+{% endblock %}
+
+{% block content %}
+<p>
+    <strong>You have {{ C.ENDOWMENT }} tokens this rounds.</strong><br>
+</p>
+
+{{ formfield "contribution" }}
+{{ next_button }}
+{% endblock %}

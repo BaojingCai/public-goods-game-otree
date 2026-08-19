@@ -1,0 +1,20 @@
+# oTree
+venv
+staticfiles
+_static_root
+_bots*s
+__temp*
+*.otreezip
+*.sqlite3
+db.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode/
+*~

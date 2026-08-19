@@ -1,0 +1,34 @@
+{% block title %}
+    Results - Round {{ round_number }}
+{% endblock %}
+
+{% block content %}
+<table class = "resultsTable" style="width:600px; margin:20px">
+    <tr><td>Your contribution:</td><td>{{ contribution }}</td></tr>
+
+    <tr>
+        <td>Other's contributions:</td>
+
+        {% for p in others %}
+            <td>{{ p.contribution }}</td>
+        {% endfor %}
+    </tr>
+
+    <tr><td>Total contribution:</td><td>{{ total_contribution }}</td></tr>
+    <tr><td>Individual share:</td><td>{{ individual_share }}</td></tr>
+    <tr><td>Your round savings:</td><td>{{ kept }} </td></tr>
+    <tr><td>Your round payoff:</td><td>{{ round_payoff }}</td></tr>
+    <tr><td>Total payoff so far:</td><td>{{ total_payoff }}</td></tr>
+
+</table>
+
+{% if round_number < C.NUM_ROUNDS %}
+<p>The next round will begin soon.</p>
+{% else %}
+<p>This is the final round. Thank you for your participation!</p>
+{% endif %}
+
+{{ next_button }}
+{% endblock %}
+
+

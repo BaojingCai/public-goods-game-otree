@@ -1,0 +1,17 @@
+{% block title %}
+    Welcome to the Experiment
+{% endblock %}
+
+{% block content %}
+<p>
+    Thank you for participating in this economic experiment!<br>
+    You will be playing a <strong>Public Goods Game</strong> with {{ C.PLAYERS_PER_GROUP }} players over {{C.NUM_ROUNDS}} rounds.
+</p>
+
+<p class="lead text-primary">
+    Your decisions will directly influence your earning.<br>
+    Please read the instructions carefully before starting!
+</p>
+
+{{ next_button }}
+{% endblock %}

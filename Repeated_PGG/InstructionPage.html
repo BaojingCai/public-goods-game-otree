@@ -1,0 +1,28 @@
+{% block title %}
+    Instruction
+{% endblock %}
+
+{% block content %}
+<p>
+    In each round, you will receive an endowment of <strong>{{ C.ENDOWMENT }}</strong>.<br>
+    You can choose how much to keep for yourself and how much to contribute to your group project.
+</p>
+
+<p>
+    The total contributions from all {{ C.PLAYERS_PER_GROUP }} group members will be multiplied by <strong>{{ C.MULTIPLIER }}</strong>,<br>
+    and the resulting amount will be divided equally among all members.
+</p>
+
+<p>
+    <strong>Your payoff for the round</strong> = Endowment - Contribution + Individual Share
+</p>
+
+<em>Example:</em>
+    <ul>
+    <li>Each player has {{ C.ENDOWMENT }} and contributes all of it to the group project</li>
+    <li>Total contribution: {{ C.ENDOWMENT }} × {{ C.PLAYERS_PER_GROUP }} = {{ example_pool }}. After the multiplier: {{ example_pool }} × {{ C.MULTIPLIER }} = {{ example_multiplied }}</li>
+    <li>Each player gets {{ example_multiplied }} ÷ {{ C.PLAYERS_PER_GROUP }} = {{ example_share }}. Thus, each earns: {{ C.ENDOWMENT }} − {{ C.ENDOWMENT }} + {{ example_share }} = {{ example_share }}</li>
+    </ul>
+
+{{ next_button }}
+{% endblock %}
